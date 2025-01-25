@@ -1,0 +1,55 @@
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>3D Quilt Pattern Generator</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+  <script type="module" src="quilt.js"></script>
+</head>
+<body>
+  <div class="container">
+    <div class="controls">
+      <h1>Quilt Pattern Generator</h1>
+      
+      <div class="control-group">
+        <label for="pattern">Base Pattern:</label>
+        <select id="pattern">
+          <option value="log-cabin">Log Cabin</option>
+          <option value="flying-geese">Flying Geese</option>
+          <option value="nine-patch">Nine Patch</option>
+          <option value="star">Star Block</option>
+        </select>
+      </div>
+
+      <div class="control-group">
+        <label for="colors">Color Scheme:</label>
+        <select id="colors">
+          <option value="traditional">Traditional</option>
+          <option value="modern">Modern</option>
+          <option value="pastel">Pastel</option>
+          <option value="monochrome">Monochrome</option>
+        </select>
+      </div>
+
+      <div class="control-group">
+        <label for="size">Grid Size:</label>
+        <input type="range" id="size" min="2" max="8" value="4">
+        <span id="size-value">4 x 4</span>
+      </div>
+
+      <div class="control-group">
+        <label for="rotation">Block Rotation:</label>
+        <input type="range" id="rotation" min="0" max="360" value="0">
+        <span id="rotation-value">0°</span>
+      </div>
+
+      <button id="generate">Generate New Pattern</button>
+      <button id="export">Export Pattern</button>
+    </div>
+    
+    <div id="canvas-container"></div>
+  </div>
+<script defer src="https://static.cloudflareinsights.com/beacon.min.js/v8c78df7c7c0f484497ecbca7046644da1771523124516" integrity="sha512-8DS7rgIrAmghBFwoOTujcf6D9rXvH8xm8JQ1Ja01h9QX8EzXldiszufYa4IFfKdLUKTTrnSFXLDkUEOTrZQ8Qg==" data-cf-beacon='{"version":"2024.11.0","token":"4c6229722a6346bc8eb5cb0e5eae5d41","server_timing":{"name":{"cfCacheStatus":true,"cfEdge":true,"cfExtPri":true,"cfL4":true,"cfOrigin":true,"cfSpeedBrain":true},"location_startswith":null}}' crossorigin="anonymous"></script>
+</body>
+</html>
